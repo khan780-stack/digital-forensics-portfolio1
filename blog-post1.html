@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Memory Forensics Using Volatility 3 | Muhammad Altaf Khan</title>
+
+<meta name="description" content="Learn how memory forensics works using Volatility 3 and discover how investigators analyze RAM images to identify malicious activity.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header id="siteHeader">
+<nav class="wrap">
+<a href="index.html#home" class="logo">ALTAF<span>.</span></a>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="index.html#home">Home</a></li>
+<li><a href="index.html#about">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="blog.html" class="active">Blog</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+
+<a href="index.html#contact" class="nav-cta">Let's Talk</a>
+</nav>
+</header>
+
+
+<section class="page-hero">
+<div class="wrap">
+
+<div class="eyebrow">Digital Forensics</div>
+
+<h1>Memory Forensics Using Volatility 3</h1>
+
+<p>
+Understanding how investigators analyze RAM images to uncover
+running processes, malware, network connections, and evidence
+that disappears after a computer is powered off.
+</p>
+
+</div>
+</section>
+
+
+<section class="section-pad">
+
+<div class="wrap" style="max-width:850px;">
+
+<h2>Introduction</h2>
+
+<p>
+Memory forensics is one of the most important areas of Digital
+Forensics. Unlike hard drives, Random Access Memory (RAM)
+contains live information about a running operating system.
+Analyzing memory allows investigators to discover malicious
+processes, active network connections, loaded drivers, encryption
+keys, command history, and evidence that may never be written to
+disk.
+</p>
+
+<br>
+
+<h2>What is Volatility 3?</h2>
+
+<p>
+Volatility 3 is an open-source memory forensic framework used by
+security professionals, incident responders, and digital forensic
+investigators. It provides a collection of plugins that examine
+memory images collected from Windows, Linux, and macOS systems.
+</p>
+
+<br>
+
+<h2>Why Memory Analysis Matters</h2>
+
+<p>
+Traditional disk forensics cannot always detect malware running
+only in memory. Modern attackers frequently use fileless malware,
+PowerShell scripts, and injected processes that disappear after a
+system restarts. Memory analysis helps investigators recover this
+valuable evidence before it is lost.
+</p>
+
+<br>
+
+<h2>Common Information Found in RAM</h2>
+
+<ul style="margin-left:25px;line-height:2;">
+<li>Running processes</li>
+<li>Parent-child process relationships</li>
+<li>Loaded DLL files</li>
+<li>Network connections</li>
+<li>User sessions</li>
+<li>Registry information</li>
+<li>Command history</li>
+<li>Encryption keys</li>
+<li>Injected malicious code</li>
+<li>Hidden processes</li>
+</ul>
+
+<br>
+
+<h2>Useful Volatility 3 Plugins</h2>
+
+<p>
+Some commonly used plugins include:
+</p>
+
+<ul style="margin-left:25px;line-height:2;">
+<li><strong>windows.info</strong> – Displays operating system information.</li>
+
+<li><strong>windows.pslist</strong> – Lists running processes.</li>
+
+<li><strong>windows.pstree</strong> – Displays process hierarchy.</li>
+
+<li><strong>windows.cmdline</strong> – Shows process command-line arguments.</li>
+
+<li><strong>windows.netscan</strong> – Displays network connections.</li>
+
+<li><strong>windows.dlllist</strong> – Lists DLLs loaded into processes.</li>
+
+<li><strong>windows.filescan</strong> – Searches for file objects.</li>
+
+<li><strong>windows.handles</strong> – Displays process handles.</li>
+</ul>
+
+<br>
+
+<h2>Basic Investigation Workflow</h2>
+
+<ol style="margin-left:25px;line-height:2;">
+<li>Acquire a memory image safely.</li>
+
+<li>Identify the operating system profile.</li>
+
+<li>List active processes.</li>
+
+<li>Look for suspicious parent-child relationships.</li>
+
+<li>Review active network connections.</li>
+
+<li>Analyze command-line activity.</li>
+
+<li>Check loaded DLLs.</li>
+
+<li>Extract suspicious files if necessary.</li>
+
+<li>Document every finding.</li>
+</ol>
+
+<br>
+
+<h2>Example Commands</h2>
+
+<pre style="background:#171923;color:white;padding:20px;border-radius:10px;overflow:auto;">
+python3 vol.py -f memory.raw windows.info
+
+python3 vol.py -f memory.raw windows.pslist
+
+python3 vol.py -f memory.raw windows.netscan
+
+python3 vol.py -f memory.raw windows.pstree
+</pre>
+
+<br>
+
+<h2>Skills Learned</h2>
+
+<p>
+Working with Volatility 3 improves practical knowledge of Digital
+Forensics and Incident Response (DFIR). It teaches investigators
+how to identify suspicious activity, understand malware behavior,
+analyze compromised systems, and produce evidence suitable for
+incident reports.
+</p>
+
+<br>
+
+<h2>Conclusion</h2>
+
+<p>
+Memory forensics plays a critical role in modern cyber
+investigations. Using Volatility 3 allows investigators to examine
+live memory, detect hidden malware, identify attacker activity,
+and recover valuable evidence that may not exist anywhere else.
+Developing strong memory analysis skills is essential for anyone
+pursuing a career in Cyber Security or Digital Forensics.
+</p>
+
+<br><br>
+
+<a href="blog.html" class="btn btn-solid">
+← Back to Blogs
+</a>
+
+</div>
+
+</section>
+
+
+<footer>
+<div class="wrap">
+
+<div class="foot-bottom">
+
+<span>© 2026 Muhammad Altaf Khan. All Rights Reserved.</span>
+
+</div>
+
+</div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
