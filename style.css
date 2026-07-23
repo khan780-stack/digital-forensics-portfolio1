@@ -382,7 +382,11 @@
   border:1px solid var(--line-dark);color:var(--muted);transition:.2s;
 }
 .filter-btn:hover{border-color:var(--ink);color:var(--ink);}
-.filter-btn.active{background:var(--ink);border-color:var(--ink);color:#fff;}
+.filter-btn.active{
+    background: var(--amber);
+    border-color: var(--amber);
+    color: var(--dark);
+}
 
 /* ---------- SERVICES ---------- */
 .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
